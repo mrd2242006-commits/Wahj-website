@@ -14,3 +14,12 @@ nav a { color: #facc15; text-decoration: none; margin: 0 15px; font-weight: bold
 .card p { color: #cbd5e1; line-height: 1.6; }
 .team { list-style: none; margin-top: 20px; line-height: 2.2; font-size: 18px; }
 footer { background: #020617; padding: 20px; margin-top: 40px; color: #94a3b8; }
+h1, h2, h3 { font-family: "Traditional Arabic", Tahoma, sans-serif; }
+.form-box { background: #1e293b; max-width: 400px; margin: 40px auto; padding: 30px; border-radius: 15px; }
+.form-box h2 { margin-bottom: 20px; color: #facc15; }
+.form-box label { display: block; text-align: right; margin: 15px 0 5px; font-weight: bold; }
+.form-box input { width: 100%; padding: 12px; border: none; border-radius: 10px; background: #0f172a; color: white; }
+.form-box button { border: none; cursor: pointer; width: 100%; font-size: 16px; }
+.form-box p { margin-top: 15px; color: #cbd5e1; }
+.form-box p a { color: #facc15; text-decoration: none; font-weight: bold; }
+.card img { width: 100%; border-radius: 10px; margin-bottom: 10px; }
